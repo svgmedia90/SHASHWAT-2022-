@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100300">
+
+<title>SHASHWAT 🔥 [ 2022 ]™</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    min-height:100dvh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:16px;
+    font-family:Arial,Helvetica,sans-serif;
+    color:#fff;
+    background:
+    radial-gradient(ellipse at top,#70150080,transparent 55%),
+    radial-gradient(ellipse at bottom,#50000070,transparent 55%),
+    #030303;
+    overflow-x:hidden;
+}
+
+/* BACKGROUND GRID */
+
+.grid{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background-image:
+    linear-gradient(#ff55000c 1px,transparent 1px),
+    linear-gradient(90deg,#ff55000c 1px,transparent 1px);
+    background-size:30px 30px;
+}
+
+/* INFERNO ANIMATED BOUNDARY */
+
+.frame{
+    position:relative;
+    width:100%;
+    max-width:420px;
+    padding:3px;
+    border-radius:27px;
+    overflow:hidden;
+    box-shadow:
+    0 0 15px #ff330090,
+    0 0 40px #ff550040,
+    0 0 80px #ff000020;
+}
+
+.frame::before{
+    content:"";
+    position:absolute;
+    inset:-100%;
+    background:conic-gradient(
+        #450000,
+        #ff0000,
+        #ff5500,
+        #ffcc00,
+        #ffffff,
+        #ff9900,
+        #ff0000,
+        #450000,
+        #ff5500,
+        #450000
+    );
+    animation:rotate 4s linear infinite;
+}
+
+.card{
+    position:relative;
+    padding:24px 18px 20px;
+    border-radius:24px;
+    text-align:center;
+    overflow:hidden;
+    background:
+    radial-gradient(ellipse at top,#401000,transparent 50%),
+    linear-gradient(145deg,#190700,#050505 55%,#200600);
+}
+
+/* PREMIUM TOP LABEL */
+
+.vip{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:9px 20px;
+    border:1px solid #ffc13d80;
+    border-radius:30px;
+    background:linear-gradient(
+        90deg,#261000,#492000,#261000
+    );
+    color:#ffdc80;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:3px;
+    box-shadow:0 0 18px #ff990025;
+}
+
+/* FIRE LOGO RING */
+
+.logo-box{
+    position:relative;
+    width:145px;
+    height:145px;
+    margin:34px auto 23px;
+    padding:5px;
+    border-radius:50%;
+    background:#080808;
+    box-shadow:
+    0 0 20px #ff550090,
+    0 0 45px #ff220060,
+    0 0 70px #ff990020;
+}
+
+.logo-box::before{
+    content:"";
+    position:absolute;
+    inset:-4px;
+    border:3px solid transparent;
+    border-top-color:#ffcc00;
+    border-right-color:#ff5500;
+    border-bottom-color:#ff0000;
+    border-radius:50%;
+    animation:rotate 2.5s linear infinite;
+}
+
+.logo-box::after{
+    content:"";
+    position:absolute;
+    inset:-11px;
+    border:1px dashed #ff990090;
+    border-radius:50%;
+    animation:reverse 15s linear infinite;
+}
+
+.logo{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    border-radius:50%;
+    border:2px solid #ff9d30;
+}
+
+.crown{
+    position:absolute;
+    z-index:3;
+    top:-25px;
+    left:50%;
+    transform:translateX(-50%);
+    width:48px;
+    height:36px;
+    filter:drop-shadow(0 0 10px #ffb30090);
+}
+
+.fallback{
+    display:none;
+    width:100%;
+    height:100%;
+    align-items:center;
+    justify-content:center;
+    color:#ffd36b;
+    font-size:48px;
+    font-weight:900;
+}
+
+/* ROYAL METALLIC NAME */
+
+h1{
+    font-size:clamp(32px,10vw,47px);
+    font-weight:900;
+    letter-spacing:-1.3px;
+    line-height:1.15;
+    background:linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fff0ae 20%,
+        #ffcf54 40%,
+        #b77300 58%,
+        #ffeaa0 78%,
+        #e5a32a 100%
+    );
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 3px 3px #000);
+}
+
+.fire{
+    display:inline-block;
+    color:#ff6600;
+    -webkit-text-fill-color:initial;
+    font-size:30px;
+    filter:drop-shadow(0 0 8px #ff4400);
+}
+
+.estd{
+    display:block;
+    margin-top:8px;
+    font-size:23px;
+    font-weight:900;
+    letter-spacing:5px;
+    color:#ffca66;
+    -webkit-text-fill-color:#ffca66;
+}
+
+.subtitle{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    margin:13px 0 19px;
+    color:#ffc4a0;
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+.subtitle::before,
+.subtitle::after{
+    content:"";
+    width:24px;
+    height:1px;
+    background:#ff6600;
+}
+
+/* ULTRA GLOW TELEGRAM BUTTON */
+
+.join-btn{
+    position:relative;
+    width:100%;
+    min-height:67px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    padding:16px 8px;
+    border:1px solid #ffd4a0;
+    border-radius:14px;
+    background:linear-gradient(
+        180deg,
+        #ff9a30,
+        #ff4800 35%,
+        #e80000 75%,
+        #a90000
+    );
+    color:#ffffff;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:900;
+    text-shadow:0 2px 3px #0005;
+    box-shadow:
+    0 5px 0 #701500,
+    0 0 25px #ff440080,
+    inset 0 1px 0 #ffffff90;
+    overflow:hidden;
+    animation:glow 1.8s ease-in-out infinite;
+    transition:transform .15s;
+}
+
+.join-btn svg{
+    width:32px;
+    height:32px;
+    flex-shrink:0;
+    fill:white;
+}
+
+.join-btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:45%;
+    height:100%;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #ffffff85,
+        transparent
+    );
+    transform:skewX(-25deg);
+    animation:shine 2.6s infinite;
+}
+
+.join-btn:active{
+    transform:scale(.97);
+}
+
+.join-btn:focus-visible{
+    outline:3px solid white;
+    outline-offset:4px;
+}
+
+.telegram-note{
+    font-size:11px;
+    font-weight:500;
+    color:#d4c4ba;
+    margin-top:16px;
+}
+
+/* GOLD SEPARATOR */
+
+.divider{
+    height:1px;
+    margin:21px 0 17px;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #ff6600,
+        #ffda80,
+        #ff6600,
+        transparent
+    );
+}
+
+/* PREMIUM FEATURE BOXES */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:8px;
+}
+
+.feature{
+    position:relative;
+    padding:14px 4px;
+    border-radius:11px;
+    border:1px solid #ff770045;
+    background:linear-gradient(
+        145deg,#2b1000,#0c0500
+    );
+    box-shadow:inset 0 0 12px #ff550008;
+}
+
+.feature span{
+    display:block;
+    font-size:24px;
+    margin-bottom:9px;
+}
+
+.feature strong{
+    display:block;
+    font-size:10px;
+    line-height:1.5;
+    color:#ffdda0;
+}
+
+.footer{
+    margin-top:19px;
+    font-size:9px;
+    line-height:1.7;
+    color:#b3a39a;
+}
+
+.footer-brand{
+    color:#e8b65c;
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:8px;
+}
+
+/* ANIMATIONS */
+
+@keyframes rotate{
+    to{transform:rotate(360deg)}
+}
+
+@keyframes reverse{
+    to{transform:rotate(-360deg)}
+}
+
+@keyframes shine{
+    0%{left:-100%}
+    65%,100%{left:150%}
+}
+
+@keyframes glow{
+    0%,100%{
+        box-shadow:
+        0 5px 0 #701500,
+        0 0 18px #ff440060;
+    }
+
+    50%{
+        box-shadow:
+        0 5px 0 #701500,
+        0 0 38px #ff6600a0;
+    }
+}
+
+/* MOBILE OPTIMIZATION */
+
+@media(max-width:360px){
+
+    .card{
+        padding:20px 13px;
+    }
+
+    .logo-box{
+        width:120px;
+        height:120px;
+    }
+
+    .join-btn{
+        font-size:18px;
+    }
+
+    .fire{
+        font-size:24px;
+    }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+    *,*::before,*::after{
+        animation:none!important;
+        transition:none!important;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="grid"></div>
+
+<div class="frame">
+
+<main class="card">
+
+    <div class="vip">
+        ★ PREMIUM VIP ★
+    </div>
+
+    <!-- LOGO -->
+
+    <div class="logo-box">
+
+        <svg class="crown"
+             viewBox="0 0 48 36"
+             aria-hidden="true">
+
+            <path fill="#ffce55"
+                  d="M3 5L14 15L24 1L34 15L45 5L40 28H8Z"/>
+
+            <rect fill="#ffce55"
+                  x="8" y="31"
+                  width="32" height="4" rx="1"/>
+
+        </svg>
+
+        <img src="./logo.png"
+             class="logo"
+             alt="Shashwat Logo"
+             width="135"
+             height="135"
+             onerror="this.style.display='none';document.getElementById('fallback').style.display='flex';">
+
+        <div class="fallback" id="fallback">
+            S
+        </div>
+
+    </div>
+
+    <!-- CHANNEL NAME -->
+
+    <h1>
+
+        SHASHWAT <span class="fire">🔥</span>
+
+        <span class="estd">[ 2022 ]™</span>
+
+    </h1>
+
+    <div class="subtitle">
+        CRICKET ANALYSIS
+    </div>
+
+    <!-- TELEGRAM BUTTON -->
+
+    <a href="https://t.me/+p2QUglAclkM4NTVl"
+       class="join-btn"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <svg viewBox="0 0 24 24"
+             aria-hidden="true">
+
+            <path d="M21.8 2.8 2.9 10.1c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.9 5.8c.2.7.1 1 .8 1 .5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.9L23.1 4c.3-1.3-.5-1.7-1.3-1.2ZM9.4 12.8l9.4-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.5-1.9-4.8Z"/>
+
+        </svg>
+
+        Join Shashwat Vip
+
+    </a>
+
+    <div class="telegram-note">
+        Connect Directly On Telegram
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- FEATURES -->
+
+    <div class="features">
+
+        <div class="feature">
+            <span>🏏</span>
+            <strong>MATCH<br>INSIGHTS</strong>
+        </div>
+
+        <div class="feature">
+            <span>📊</span>
+            <strong>CRICKET<br>ANALYSIS</strong>
+        </div>
+
+        <div class="feature">
+            <span>⚡</span>
+            <strong>MATCH<br>UPDATES</strong>
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        <div class="footer-brand">
+            SHASHWAT [ 2022 ]™
+        </div>
+
+        For informational and entertainment purposes.<br>
+        Match outcomes are not guaranteed.
+
+    </div>
+
+</main>
+
+</div>
+
+</body>
+</html>
